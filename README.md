@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi there 👋, I'm Tuğba Çisem!
 
-<!--
-**tugbacsm/tugbacsm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a 2nd-year Information Systems Engineering student at Piri Reis University, constantly learning and building logic-driven projects.
 
-Here are some ideas to get you started:
+* 💻 **Tech Stack:** Python, Java, C, C++, JavaScript, HTML, CSS.
+* 🌱 **Currently focusing on:** Enhancing my skills in modern web technologies and Object-Oriented Programming.
+* 🛠️ **Tools:** GitHub Copilot, Git.
+* 🎓 **Certifications:** Holding multiple Cisco Networking Academy certificates (Introduction to Cybersecurity, IoT, Network Technician, Digital Transformation, JavaScript Essentials).
+* 📫 **How to reach me:** https://www.linkedin.com/in/tu%C4%9Fba-%C3%A7isem-berber-6911b22a9/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Projects
+
+*   **[Interactive Math Game](#):** A web-based game built with HTML, CSS, and JavaScript, featuring a timer, dynamic scoring, and game history to practice basic math operations.
+*   **[Multi-Language Dictionary App](#):** A versatile dictionary application developed in Python, utilizing File I/O for data persistence and word management across different languages.
