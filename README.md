@@ -1,5 +1,5 @@
 ### Hi there 👋, I'm Tuğba Çisem!
-I am a 3rd-year Information Systems Engineering (Bilişim Sistemleri Mühendisliği) student at Piri Reis University (GPA: 2.92), building backend, database, and web applications.
+I am a 3rd-year Information Systems Engineering (Bilişim Sistemleri Mühendisliği) student at Piri Reis University (GPA: 2.91), building backend, database, and web applications.
 
 * 💻 **Tech Stack:**
   * Backend: C#, .NET, ASP.NET Core MVC, Entity Framework Core, Node.js
@@ -18,5 +18,5 @@ I am a 3rd-year Information Systems Engineering (Bilişim Sistemleri Mühendisli
 
 ### 🚀 Featured Projects
 
-* **İşTakip / CSM:** A multi-page task tracking web application built with HTML, CSS, JavaScript, and MySQL for COMP313 and database coursework.
-* **Interactive Math Game: A web-based game built with HTML, CSS, and JavaScript featuring a timer, dynamic scoring, and game history for practicing basic arithmetic.
+- **İşTakip / CSM:** A multi-page task tracking web application built with HTML, CSS, JavaScript, and MySQL for COMP313 and database coursework.
+- **[Interactive Math Game](https://github.com/tugbacsm/MATH-GAME):** A web-based game built with HTML, CSS, and JavaScript featuring a timer, dynamic scoring, and game history for practicing basic arithmetic.
