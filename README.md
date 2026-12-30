@@ -18,5 +18,5 @@ I am a 3rd-year Information Systems Engineering (Bilişim Sistemleri Mühendisli
 
 ### 🚀 Featured Projects
 
-- **İşTakip / CSM:** A multi-page task tracking web application built with HTML, CSS, JavaScript, and MySQL for COMP313 and database coursework.
+- **[İşTakip / CSM](https://github.com/tugbacsm/is-takip-csm):** A multi-page task tracking web application built with Node.js, Express, MySQL, HTML, CSS, and JavaScript for COMP313 and database coursework.
 - **[Interactive Math Game](https://github.com/tugbacsm/MATH-GAME):** A web-based game built with HTML, CSS, and JavaScript featuring a timer, dynamic scoring, and game history for practicing basic arithmetic.
